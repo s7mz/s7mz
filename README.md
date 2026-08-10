@@ -1,4 +1,4 @@
-<h1 align="center">s7mz</h1>
+<h1 align="center">symz</h1>
 
 <p align="center">
   <a href="https://x.com/s7mz7"><img src="https://img.shields.io/badge/@s7mz7-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
