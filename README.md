@@ -36,9 +36,3 @@
 **Lead Developer / Owner**
 
 <a href="https://discord.gg/jjx"><img src="https://img.shields.io/badge/discord.gg/jjx-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-
----
-
-<p align="center">
-  <sub>always building something</sub>
-</p>
