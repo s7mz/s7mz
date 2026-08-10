@@ -15,7 +15,7 @@
   studio      Frameworks Studios
   langs       Luau
   stack       Knit · React · ByteNet
-  location    Stavanger, Norway (CEST)
+  location    Stavanger, Norway [CEST]
   age         18
 ```
 
