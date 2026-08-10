@@ -11,7 +11,7 @@
 
 ```
   handle      symz
-  role        Gameplay Engineer
+  role        Fullstack Game Designer
   studio      Frameworks Studios
   langs       Luau
   stack       Knit · React · ByteNet
