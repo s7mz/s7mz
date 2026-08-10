@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://x.com/s7mz7"><img src="https://img.shields.io/badge/@s7mz7-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.roblox.com/users/5745861657/profile"><img src="https://img.shields.io/badge/Roblox-000000?style=flat-square&logo=roblox&logoColor=white" alt="Roblox" /></a>
+  <a href="https://www.roblox.com/users/5745861657/profile"><img src="https://img.shields.io/badge/s7mz7-000000?style=flat-square&logo=roblox&logoColor=white" alt="Roblox" /></a>
 </p>
 
 ---
