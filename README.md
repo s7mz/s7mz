@@ -16,7 +16,7 @@
   langs       Luau
   stack       Knit · React · ByteNet
   location    Stavanger, Norway [CEST]
-  age         18
+  age         19
 ```
 
 ---
